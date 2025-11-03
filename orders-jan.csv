@@ -1,0 +1,62 @@
+order_id,order_date,customer_id,customer_email,customer_name,product_id,product_name,product_category,quantity,unit_price,total_price,country,payment_status
+ORD-2025-0001,2025-01-14,CUST-5432,anna.williams@email.com,Anna Williams,PROD-567,Wireless Mouse,Electronics,3,29.99,89.97,Germany,completed
+ORD-2025-0002,2025-01-22T14:23:45Z,CUST-7891,david.garcia@email.com,David Garcia,PROD-234,Cotton T-Shirt,Clothing,2,19.99,39.98,USA,pending
+ORD-2025-0003,01/15/2025,CUST-3456,john.johnson@email.com,John Johnson,PROD-789,Blender,Home & Kitchen,1,39.99,39.99,United Kingdom,completed
+ORD-2025-0004,2025-01-08,CUST-2134,sarah.martinez@email.com,Sarah Martinez,PROD-456,Running Shoes,Clothing,1,89.99,89.99,Canada,completed
+ORD-2025-0005,2025-01-19T09:12:33Z,CUST-8765,mike.brown@email.com,Mike Brown,PROD-890,USB-C Cable,Electronics,5,12.99,64.95,France,failed
+ORD-2025-0006,01/25/2025,CUST-4567,emily.davis@email.com,Emily Davis,PROD-123,Laptop Stand,Electronics,2,45.00,90.00,Australia,completed
+ORD-2025-0007,2025-01-11,CUST-6789,lisa.rodriguez@email.com,Lisa Rodriguez,PROD-345,Yoga Mat,Sports,3,24.99,74.97,US,pending
+ORD-2025-0008,2025-01-27T18:45:12Z,CUST-1234,james.miller@email.com,James Miller,PROD-678,Bluetooth Headphones,Electronics,1,79.99,79.99,United Kingdom,completed
+ORD-2025-0009,01/05/2025,CUST-9012,emma.jones@email.com,Emma Jones,PROD-901,Coffee Maker,Home & Kitchen,2,49.99,99.98,United States,failed
+ORD-2025-0010,2025-01-17,,CUST-3456,Robert Smith,PROD-234,Denim Jeans,Clothing,1,59.99,59.99,Germany,completed
+ORD-2025-0011,2025-01-23T11:30:22Z,CUST-7890,anna.garcia@email.com,Anna Garcia,PROD-567,Winter Jacket,Clothing,1,129.99,129.99,UK,pending
+ORD-2025-0012,01/13/2025,CUST-2345,chris.williams@email.com,Chris Williams,PROD-789,Non-Stick Pan,Home & Kitchen,3,34.99,104.97,Canada,completed
+ORD-2025-0013,2025-01-09,CUST-4567,maria.brown@email.com,Maria Brown,PROD-456,Wireless Mouse,Electronics,2,29.99,59.98,USA,completed
+ORD-2025-0014,2025-01-21T16:20:15Z,CUST-6789,tom.martinez@email.com,Tom Martinez,PROD-890,USB-C Cable,Electronics,4,12.99,51.96,France,failed
+ORD-2025-0015,01/18/2025,CUST-8901,jessica.johnson@email.com,Jessica Johnson,PROD-123,Running Shoes,Clothing,1,89.99,89.99,Australia,pending
+ORD-2025-0016,2025-01-12,CUST-1234,john.davis@email.com,John Davis,PROD-345,Bluetooth Headphones,Electronics,1,79.99,79.99,United Kingdom,completed
+ORD-2025-0017,2025-01-26T08:15:40Z,CUST-3456,sarah.rodriguez@email.com,Sarah Rodriguez,PROD-678,Cotton T-Shirt,Clothing,4,19.99,79.96,US,completed
+ORD-2025-0018,01/07/2025,CUST-5678,mike.miller@email.com,Mike Miller,PROD-901,Laptop Stand,Electronics,1,45.00,45.00,Germany,failed
+ORD-2025-0019,2025-01-24,CUST-7890,emily.jones@email.com,Emily Jones,PROD-234,Yoga Mat,Sports,2,24.99,49.98,Canada,pending
+ORD-2025-0020,2025-01-16T13:45:28Z,,CUST-9012,David Smith,PROD-567,Blender,Home & Kitchen,1,39.99,39.99,United States,completed
+ORD-2025-0021,01/22/2025,CUST-2345,lisa.williams@email.com,Lisa Williams,PROD-789,Winter Jacket,Clothing,1,129.99,129.99,UK,completed
+ORD-2025-0022,2025-01-10,CUST-4567,james.garcia@email.com,James Garcia,PROD-456,Coffee Maker,Home & Kitchen,2,49.99,99.98,France,failed
+ORD-2025-0023,2025-01-28T19:30:55Z,CUST-6789,emma.brown@email.com,Emma Brown,PROD-890,Denim Jeans,Clothing,1,59.99,59.99,Australia,pending
+ORD-2025-0024,01/14/2025,CUST-8901,robert.martinez@email.com,Robert Martinez,PROD-123,Wireless Mouse,Electronics,3,29.99,89.97,USA,completed
+ORD-2025-0025,2025-01-20,CUST-1234,anna.johnson@email.com,Anna Johnson,PROD-345,USB-C Cable,Electronics,5,12.99,64.95,Germany,completed
+ORD-2025-0026,2025-01-06T10:12:33Z,CUST-3456,chris.davis@email.com,Chris Davis,PROD-678,Running Shoes,Clothing,2,89.99,179.98,United Kingdom,failed
+ORD-2025-0027,01/19/2025,CUST-5678,maria.rodriguez@email.com,Maria Rodriguez,PROD-901,Non-Stick Pan,Home & Kitchen,1,34.99,34.99,Canada,pending
+ORD-2025-0028,2025-01-13,CUST-7890,tom.miller@email.com,Tom Miller,PROD-234,Bluetooth Headphones,Electronics,1,79.99,79.99,US,completed
+ORD-2025-0029,2025-01-25T15:40:18Z,CUST-9012,jessica.jones@email.com,Jessica Jones,PROD-567,Laptop Stand,Electronics,2,45.00,90.00,France,completed
+ORD-2025-0030,01/11/2025,,CUST-2345,John Williams,PROD-789,Cotton T-Shirt,Clothing,3,19.99,59.97,Australia,failed
+ORD-2025-0031,2025-01-23,CUST-4567,sarah.garcia@email.com,Sarah Garcia,PROD-456,Yoga Mat,Sports,1,24.99,24.99,United States,pending
+ORD-2025-0032,2025-01-17T12:25:45Z,CUST-6789,mike.brown@email.com,Mike Brown,PROD-890,Winter Jacket,Clothing,1,129.99,129.99,UK,completed
+ORD-2025-0033,01/26/2025,CUST-8901,emily.martinez@email.com,Emily Martinez,PROD-123,Blender,Home & Kitchen,2,39.99,79.98,Germany,completed
+ORD-2025-0034,2025-01-09,CUST-1234,david.johnson@email.com,David Johnson,PROD-345,Coffee Maker,Home & Kitchen,1,49.99,49.99,Canada,failed
+ORD-2025-0035,2025-01-21T09:15:30Z,CUST-3456,lisa.davis@email.com,Lisa Davis,PROD-678,Denim Jeans,Clothing,2,59.99,119.98,USA,pending
+ORD-2025-0036,01/15/2025,CUST-5678,james.rodriguez@email.com,James Rodriguez,PROD-901,Wireless Mouse,Electronics,1,29.99,29.99,France,completed
+ORD-2025-0037,2025-01-27,CUST-7890,emma.miller@email.com,Emma Miller,PROD-234,USB-C Cable,Electronics,4,12.99,51.96,Australia,completed
+ORD-2025-0038,2025-01-12T14:50:22Z,CUST-9012,robert.jones@email.com,Robert Jones,PROD-567,Running Shoes,Clothing,1,89.99,89.99,United Kingdom,failed
+ORD-2025-0039,01/24/2025,CUST-2345,anna.williams@email.com,Anna Williams,PROD-789,Bluetooth Headphones,Electronics,1,79.99,79.99,Canada,pending
+ORD-2025-0040,2025-01-08,,CUST-4567,Chris Garcia,PROD-456,Non-Stick Pan,Home & Kitchen,3,34.99,104.97,US,completed
+ORD-2025-0041,2025-01-18T11:35:15Z,CUST-6789,maria.brown@email.com,Maria Brown,PROD-890,Laptop Stand,Electronics,1,45.00,45.00,Germany,completed
+ORD-2025-0042,01/06/2025,CUST-8901,tom.martinez@email.com,Tom Martinez,PROD-123,Cotton T-Shirt,Clothing,5,19.99,99.95,United States,failed
+ORD-2025-0043,2025-01-22,CUST-1234,jessica.johnson@email.com,Jessica Johnson,PROD-345,Yoga Mat,Sports,2,24.99,49.98,UK,pending
+ORD-2025-0044,2025-01-14T16:20:40Z,CUST-3456,john.davis@email.com,John Davis,PROD-678,Winter Jacket,Clothing,1,129.99,129.99,France,completed
+ORD-2025-0045,01/28/2025,CUST-5678,sarah.rodriguez@email.com,Sarah Rodriguez,PROD-901,Blender,Home & Kitchen,1,39.99,39.98,Australia,completed
+ORD-2025-0046,2025-01-10,CUST-7890,mike.miller@email.com,Mike Miller,PROD-234,Coffee Maker,Home & Kitchen,2,49.99,99.98,Canada,failed
+ORD-2025-0047,2025-01-26T08:45:12Z,CUST-9012,emily.jones@email.com,Emily Jones,PROD-567,Denim Jeans,Clothing,1,59.99,59.99,USA,pending
+ORD-2025-0048,01/12/2025,CUST-2345,david.williams@email.com,David Williams,PROD-789,Wireless Mouse,Electronics,2,29.99,59.98,Germany,completed
+ORD-2025-0049,2025-01-20,CUST-4567,lisa.garcia@email.com,Lisa Garcia,PROD-456,USB-C Cable,Electronics,3,12.99,38.97,United Kingdom,completed
+ORD-2025-0050,2025-01-16T13:15:28Z,,CUST-6789,James Brown,PROD-890,Running Shoes,Clothing,1,89.99,89.99,Canada,failed
+ORD-2025-0051,01/25/2025,CUST-8901,emma.martinez@email.com,Emma Martinez,PROD-123,Bluetooth Headphones,Electronics,1,79.99,79.99,US,pending
+ORD-2025-0052,2025-01-11,CUST-1234,robert.johnson@email.com,Robert Johnson,PROD-345,Non-Stick Pan,Home & Kitchen,4,34.99,139.96,France,completed
+ORD-2025-0053,2025-01-23T10:30:45Z,CUST-3456,anna.davis@email.com,Anna Davis,PROD-678,Laptop Stand,Electronics,1,45.00,45.00,Australia,completed
+ORD-2025-0054,01/07/2025,CUST-5678,chris.rodriguez@email.com,Chris Rodriguez,PROD-901,Cotton T-Shirt,Clothing,2,19.99,39.98,United States,failed
+ORD-2025-0055,2025-01-19,CUST-7890,maria.miller@email.com,Maria Miller,PROD-234,Yoga Mat,Sports,1,24.99,24.99,UK,pending
+ORD-2025-0056,2025-01-27T15:45:33Z,CUST-9012,tom.jones@email.com,Tom Jones,PROD-567,Winter Jacket,Clothing,1,129.99,129.99,Germany,completed
+ORD-2025-0057,01/13/2025,CUST-2345,jessica.williams@email.com,Jessica Williams,PROD-789,Blender,Home & Kitchen,2,39.99,79.98,Canada,completed
+ORD-2025-0058,2025-01-09,CUST-4567,john.garcia@email.com,John Garcia,PROD-456,Coffee Maker,Home & Kitchen,1,49.99,49.99,USA,failed
+ORD-2025-0059,2025-01-21T12:20:18Z,CUST-6789,sarah.brown@email.com,Sarah Brown,PROD-890,Denim Jeans,Clothing,1,59.99,59.99,France,pending
+ORD-2025-0060,01/17/2025,,CUST-8901,Mike Martinez,PROD-123,Wireless Mouse,Electronics,3,29.99,89.97,Australia,completed
+ORD-2025-0011,2025-01-23T11:30:22Z,CUST-7890,ANNA.GARCIA@EMAIL.COM,Anna Garcia,PROD-567,Winter Jacket,Clothing,1,129.99,129.99,UK,pending
